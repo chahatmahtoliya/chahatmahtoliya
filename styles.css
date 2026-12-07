@@ -59,6 +59,24 @@ section {
   margin-bottom: 32px;
 }
 
+.project {
+  margin-bottom: 32px;
+}
+
+.cover {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2ded5;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
 ul {
   margin: 0;
   padding-left: 21px;
@@ -82,6 +100,25 @@ a:hover {
 a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 4px;
+}
+
+.button {
+  display: inline-block;
+  margin: 4px 0 14px;
+  padding: 8px 20px;
+  border-radius: 4px;
+  background: #302e2a;
+  color: #faf9f6;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #3e5263;
+  color: #fff;
+}
+
+.button:focus-visible {
+  outline-color: #3e5263;
 }
 
 footer {

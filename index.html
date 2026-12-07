@@ -3,79 +3,164 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f6">
-  <meta name="description" content="Chahat Mahtoliya's personal notebook. About me, my background, and where to find me.">
-  <title>Chahat Mahtoliya</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#2b2f6b">
+  <meta name="description" content="Chahat Mahtoliya, freelance performance marketer and developer in Delhi. Funnels, websites, apps, dashboards and integrations.">
+  <title>Chahat Mahtoliya | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles2.css">
 </head>
 <body>
+  <header class="sky">
+    <canvas id="scene" aria-hidden="true"></canvas>
+
+    <nav aria-label="Sections">
+      <a href="#projects">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="folio">
+      <div class="profile">
+        <h1>Chahat Mahtoliya</h1>
+        <p class="role">I manage projects end to end, from the code to the marketing.</p>
+        <dl>
+          <div><dt>Work</dt><dd>Freelance marketer and developer</dd></div>
+          <div><dt>Experience</dt><dd>5+ years</dd></div>
+          <div><dt>Studied</dt><dd>Kumaun University, Nainital</dd></div>
+          <div><dt>Based in</dt><dd>Delhi, India</dd></div>
+        </dl>
+        <p class="links">
+          <a href="mailto:chahatmahtoliya@gmail.com?subject=Project%20enquiry">Email me</a>
+          <a href="https://in.linkedin.com/in/chahat-mahtoliya-5b01bb408" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
+      </div>
+
+      <div class="wall">
+        <ul>
+          <li>
+            <a class="snap" href="projects/couponpush.html">
+              <span class="shot"><img src="images/couponpush.jpg" alt="" width="1120" height="700"></span>
+              <span class="caption"><strong>CouponPush</strong> deals platform</span>
+            </a>
+          </li>
+          <li>
+            <a class="snap" href="projects/wheelsyear.html">
+              <span class="shot"><img src="images/wheelsyear.jpg" alt="" width="1120" height="700"></span>
+              <span class="caption"><strong>WheelsYear</strong> car marketplace</span>
+            </a>
+          </li>
+          <li>
+            <a class="snap" href="projects/rdtrack.html">
+              <span class="shot"><img src="images/rdtrack.jpg" alt="" width="1120" height="700"></span>
+              <span class="caption"><strong>RDTrack</strong> campaign tracking</span>
+            </a>
+          </li>
+          <li>
+            <a class="snap" href="projects/referbyte.html">
+              <span class="shot"><img src="images/referbyte.jpg" alt="" width="1120" height="700"></span>
+              <span class="caption"><strong>ReferByte</strong> marketing agency</span>
+            </a>
+          </li>
+        </ul>
+        <a class="more" href="#projects">See all 7 projects</a>
+      </div>
+    </div>
+  </header>
+
   <main>
-    <header>
-      <p class="note">a personal notebook</p>
-      <h1>Chahat Mahtoliya</h1>
-      <p>Delhi, India</p>
-    </header>
+    <section class="forest" aria-labelledby="about">
+      <div class="wrap panel">
+        <h2 id="about">About me</h2>
+        <p>I run projects end to end: I plan them, write the code and handle the marketing. If you need a funnel, a website, an app or a dashboard, I can take it from the first idea to launch, then bring people to it.</p>
+        <p>You get one person managing the whole project, with fewer handoffs. I can read your campaign data, fix the page or integration behind it and keep the work moving.</p>
+      </div>
 
-    <section aria-labelledby="about">
-      <h2 id="about">Hello, I'm Chahat.</h2>
-      <p>I live in Delhi and work at the place where marketing meets engineering. I'm a performance marketer who also builds — funnels, websites, apps, dashboards — and a developer who understands why the numbers matter.</p>
-      <p>Most people are one or the other. I like being both. It means I can take an idea from strategy to shipped product without handing it off, and I can read a campaign's data and actually fix the thing that's broken.</p>
-      <p>My professional journey so far has taken me through Reclame and Kumaun University in Nainital, and I'm always interested in what's next. You can find more about my work on <a href="https://in.linkedin.com/in/chahat-mahtoliya-5b01bb408" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+      <div class="wrap panel" aria-labelledby="services">
+        <h2 id="services">How I can help</h2>
+        <p>Pick one, or press 1 to 5.</p>
+        <div class="hotbar">
+          <button class="slot" type="button" aria-pressed="true" data-name="Performance marketing" data-text="Campaigns tied to numbers you can track." data-icon="target" aria-label="Performance marketing"></button>
+          <button class="slot" type="button" aria-pressed="false" data-name="Funnels and landing pages" data-text="A clear path from click to enquiry or sale." data-icon="funnel" aria-label="Funnels and landing pages"></button>
+          <button class="slot" type="button" aria-pressed="false" data-name="Websites and apps" data-text="From first idea to a working product." data-icon="screen" aria-label="Websites and apps"></button>
+          <button class="slot" type="button" aria-pressed="false" data-name="Dashboards" data-text="Your key data in one place." data-icon="chart" aria-label="Dashboards"></button>
+          <button class="slot" type="button" aria-pressed="false" data-name="Integrations" data-text="Your tools connected and passing data to each other." data-icon="link" aria-label="Integrations"></button>
+        </div>
+        <div class="tooltip" aria-live="polite">
+          <strong id="item-name">Performance marketing</strong>
+          <span id="item-text">Campaigns tied to numbers you can track.</span>
+        </div>
+      </div>
+
+      <div class="wrap signs">
+        <div class="sign">
+          <h2>Experience</h2>
+          <h3>5+ years</h3>
+          <p>Performance marketing, funnel development and integrations, alongside building websites, apps and dashboards.</p>
+        </div>
+        <div class="sign">
+          <h2>Education</h2>
+          <h3>Kumaun University</h3>
+          <p>Nainital, India</p>
+        </div>
+      </div>
     </section>
 
-    <section aria-labelledby="experience">
-      <h2 id="experience">Experience</h2>
-      <h3>Reclame</h3>
-      <p>My experience spans performance marketing, funnel development, and integrations, alongside building websites, apps, and dashboards. My work brings marketing and development together: creating funnels, connecting tools, and building the interfaces that support them. Reclame is part of my professional journey.</p>
-      <p>More about my work is on my <a href="https://in.linkedin.com/in/chahat-mahtoliya-5b01bb408" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>.</p>
+    <section class="valley" aria-labelledby="projects">
+      <h2 id="projects" class="title">Projects</h2>
+      <div class="grid">
+        <a class="project" href="projects/couponpush.html">
+          <span class="shot"><img src="images/couponpush.jpg" alt="" width="1120" height="700"></span>
+          <h3>CouponPush</h3>
+          <p>Coupons and deals discovery for Indian shoppers.</p>
+        </a>
+        <a class="project" href="projects/wheelsyear.html">
+          <span class="shot"><img src="images/wheelsyear.jpg" alt="" width="1120" height="700"></span>
+          <h3>WheelsYear</h3>
+          <p>Explore, compare and calculate EMIs for new and used cars.</p>
+        </a>
+        <a class="project" href="projects/referbyte.html">
+          <span class="shot"><img src="images/referbyte.jpg" alt="" width="1120" height="700"></span>
+          <h3>ReferByte Media</h3>
+          <p>A performance marketing agency: marketing that compounds.</p>
+        </a>
+        <a class="project" href="projects/fitpush.html">
+          <span class="shot"><img src="images/fitpush.svg" alt="" width="1120" height="700"></span>
+          <h3>FitPush</h3>
+          <p>Wellness reminders for people who sit at a desk all day.</p>
+        </a>
+        <a class="project" href="projects/insurancebox.html">
+          <span class="shot"><img src="images/insurancebox.jpg" alt="" width="1120" height="700"></span>
+          <h3>InsuranceBox</h3>
+          <p>Lead generation for a guaranteed income life insurance plan.</p>
+        </a>
+        <a class="project" href="projects/rdtrack.html">
+          <span class="shot"><img src="images/rdtrack.jpg" alt="" width="1120" height="700"></span>
+          <h3>RDTrack</h3>
+          <p>Campaign tracking and reporting for performance marketers.</p>
+        </a>
+        <a class="project" href="projects/playercrown.html">
+          <span class="shot"><img src="images/playercrown.jpg" alt="" width="1120" height="700"></span>
+          <h3>PlayerCrown</h3>
+          <p>A casino and sports betting guide for adult readers. 18+.</p>
+        </a>
+      </div>
     </section>
 
-    <section aria-labelledby="projects">
-      <h2 id="projects">Projects</h2>
-
-      <h3><a href="https://couponpush.com" target="_blank" rel="noopener noreferrer">CouponPush</a></h3>
-      <p>A coupon and deals discovery platform for Indian shoppers. CouponPush aggregates promo codes, cashback offers, and deals across hundreds of stores — helping people save more on every order. I built and run the platform end-to-end, from the product itself to the performance marketing that drives traffic to it.</p>
-
-      <h3><a href="https://wheelsyear.com" target="_blank" rel="noopener noreferrer">WheelsYear</a></h3>
-      <p>An automotive marketplace where buyers can explore, compare specs, calculate EMIs, and discover both new and used cars across every major brand in India. WheelsYear brings together curated listings, detailed variant data, and expert editorial — a full-stack project covering product, content, and distribution.</p>
-
-      <h3><a href="https://referbytemedia.com" target="_blank" rel="noopener noreferrer">ReferByte Media</a></h3>
-      <p>A performance marketing agency built around one idea: marketing that compounds. ReferByte connects paid media, conversion creative, landing pages, CRO, and lifecycle campaigns into a single system designed to grow over time — not just spike and fade.</p>
-
-      <h3><a href="https://fitpush.online" target="_blank" rel="noopener noreferrer">FitPush</a></h3>
-      <p>A wellness reminder app built for people who sit at a desk all day. FitPush sends smart desktop notifications to drink water, stretch, and take breaks — with gamified streaks and team challenges to make the habits actually stick. Free for professionals.</p>
-
-      <h3><a href="https://www.insurancebox.site/" target="_blank" rel="noopener noreferrer">InsuranceBox</a></h3>
-      <p>A lead-generation website for a guaranteed income life insurance plan. InsuranceBox combines product education, premium enquiries, OTP-verified submissions, and compliant disclosures in one conversion-focused experience.</p>
-
-      <h3><a href="https://rdtrack.online" target="_blank" rel="noopener noreferrer">RDTrack</a></h3>
-      <p>An AI-driven tracking platform for performance marketers. RDTrack handles real-time campaign monitoring, predictive analytics, and smart reporting — giving marketers the data clarity to make faster, better decisions across every channel they run.</p>
+    <section class="night" aria-labelledby="contact">
+      <div class="wrap">
+        <h2 id="contact">Have a project in mind?</h2>
+        <p>Tell me what you're building, where you're stuck and when you need it. A few lines are enough to start.</p>
+        <div class="actions">
+          <a class="btn buransh" href="mailto:chahatmahtoliya@gmail.com?subject=Project%20enquiry">Email me about your project</a>
+          <a class="btn" href="https://in.linkedin.com/in/chahat-mahtoliya-5b01bb408" target="_blank" rel="noopener noreferrer">Find me on LinkedIn</a>
+        </div>
+        <p class="mail">chahatmahtoliya@gmail.com</p>
+      </div>
     </section>
-
-    <section aria-labelledby="skills">
-      <h2 id="skills">Skills</h2>
-      <ul>
-        <li>Performance marketing</li>
-        <li>Funnel development</li>
-        <li>Integrations</li>
-        <li>Web development</li>
-        <li>App development</li>
-        <li>Dashboard development</li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="education">
-      <h2 id="education">Education</h2>
-      <h3>Kumaun University</h3>
-      <p>Nainital, India</p>
-    </section>
-
-    <section aria-labelledby="contact">
-      <h2 id="contact">Say hello</h2>
-      <p>For a conversation or a simple hello, <a href="https://in.linkedin.com/in/chahat-mahtoliya-5b01bb408" target="_blank" rel="noopener noreferrer">find me on LinkedIn</a>.</p>
-    </section>
-
-    <footer><p>&mdash; Chahat</p></footer>
   </main>
+
+  <script src="script2.js"></script>
 </body>
 </html>
